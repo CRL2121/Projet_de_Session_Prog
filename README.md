@@ -1,6 +1,4 @@
-# [Titre du projet]
-
-Déterminer l’évolution temporelle de la relation entre le couvert neigeux dans le bassin versant de la rivière Illecillewaet et le débit et le niveau de la rivière Illecillewaet, en Colombie-Britannique.
+# [Déterminer l’évolution temporelle de la relation entre le couvert neigeux dans le bassin versant de la rivière Illecillewaet et le débit et le niveau de la rivière Illecillewaet, en Colombie-Britannique.]
 
 ## Présentation
 
