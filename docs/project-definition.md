@@ -46,6 +46,6 @@ Graphiques : Température, niveau et débit
 
 *But : noter les contraintes à prendre en compte et les points qui restent à vérifier ou à décider.*
 
-- **Contraintes :** [Temps, outils, accès aux données ou autres]
-- **Hypothèses à vérifier :** [Hypothèses de départ]
-- **Questions ouvertes :** [Points à clarifier]
+- **Contraintes :** Plusieurs autres facteurs peuvent influencé le débit et le niveau de la rivière. Il ne sera pas possible de tous les prendre en compte pour ce travail. Il n'est pas certain que j'aurais accès aux données d'avalanches.
+- **Hypothèses à vérifier :** Les changements climatiques (température et nombre d'avalanche) augmentent la rapidité de la fonte des neiges et fait augmenter le débit et/ou le niveau de la rivière.
+- **Questions ouvertes :** (Chose à clarifier)
