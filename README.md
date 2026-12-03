@@ -1,44 +1,31 @@
-# [Titre du projet]
-
-> **À personnaliser :** remplacez les éléments entre crochets, adaptez les sections à votre projet et supprimez les consignes qui ne vous sont plus utiles.
+# Déterminer l’évolution temporelle de la relation entre le couvert neigeux dans le bassin versant de la rivière Illecillewaet et le débit et le niveau de la rivière Illecillewaet, en Colombie-Britannique.
 
 ## Présentation
 
-Ce projet porte sur **[sujet ou territoire étudié]**. Il vise à **[objectif principal]**, en s’appuyant sur **[principales données ou méthodes]**, afin de **[résultat ou utilité attendue]**.
+Ce projet porte sur le bassin versant de la rivière Illecillewaet. Il vise à déterminer l'impact des changements climatiques sur le réseau hydrologique, en s’appuyant sur les données météorologiques et hydriques, afin de mieux comprendre les changements encourues et prévenir les risques associés, notamment les inondations.
 
 ### Problématique
 
-[Formulez en une ou deux phrases la question à laquelle le projet cherche à répondre.]
+De quelle manière les changements climatiques influencent la couverture neigeuse et l'hydrologie du Bassin versant de l'illecillewaet.
 
 ### Objectifs
 
-- [Objectif 1]
-- [Objectif 2]
-- [Objectif 3, si nécessaire]
+Déterminer l’évolution temporelle de la relation entre le couvert neigeux dans le bassin versant de la rivière Illecillewaet et le débit et le niveau de la rivière Illecillewaet.
+
+Déterminer l'influence de la température sur la fonte du couvert neigeux.
+Déterminer la relation temporelle entre le taux de fonte et l'impact sur le débit et/ou le niveau de la rivière.
+Évaluer si d'autres facteurs peuvent être la cause d'un changement de débit et de niveau de la rivière.
+
 
 ### Périmètre et limites
 
-- **Territoire et période étudiés :** [à préciser]
-- **Résultats attendus :** [cartes, indicateurs, analyse, outil, etc.]
-- **Limites connues :** [données manquantes, échelle, hypothèses ou autres limites]
-
-## Équipe
-
-Choisissez la section qui convient et supprimez l’autre.
+- **Territoire et période étudiés :** Parc national des Glaciers, Bassin versant de la rivière illecilewaet, à partir de 1965 
+- **Résultats attendus :** Carte du bassin versant, Graphique illustrant la vitesse de la fonte et de l'impact sur le réseau hydrologique
+- **Limites connues :** Plusieurs autres facteurs peuvent influencé le débit et le niveau de la rivière. Il ne sera pas possible de tous les prendre en compte pour ce travail.
 
 ### Projet individuel
 
-- **Auteur ou autrice :** [nom]
-- **Contact :** [facultatif]
-
-### Projet en équipe
-
-| Membre | Rôle ou responsabilités |
-| --- | --- |
-| [Nom] | [Responsabilités principales] |
-| [Nom] | [Responsabilités principales] |
-
-Répartissez le travail et convenez d’un mode de communication. Les responsabilités peuvent évoluer ; gardez cette section à jour.
+- **Auteur ou autrice :** Cynthia Roy-Leblanc
 
 ## Bien démarrer
 
