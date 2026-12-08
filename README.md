@@ -1,4 +1,4 @@
-# Déterminer l’évolution temporelle de la relation entre l'occurence des avalanches et l’indice de danger dans le parc national des Glaciers depuis 1965.
+# Évolution temporelle de la relation entre l'occurence des avalanches et l’indice de danger dans le parc national des Glaciers depuis 1965.
 
 ## Présentation
 
