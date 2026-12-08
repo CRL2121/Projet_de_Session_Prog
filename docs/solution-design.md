@@ -18,6 +18,13 @@ Vous pouvez aussi ajouter un schéma Mermaid pour illustrer le flux de traitemen
 
 | Étape | Données d’entrée | Traitement prévu | Résultat |
 | --- | --- | --- | --- |
+| Lire le fichier | [Données utilisées] | [Opération prévue] | [Donnée ou livrable produit] |
+| Choisir une colonne du CSV (indicateur à afficher sur le graphique Y) | [Données utilisées] | [Opération prévue] | [Donnée ou livrable produit] |
+| Choisir date-heure pour les X | [Données utilisées] | [Opération prévue] | [Donnée ou livrable produit] |
+| Convertir les virgules en points | [Données utilisées] | [Opération prévue] | [Donnée ou livrable produit] |
+| Filtrer les données par date à l'étude | [Données utilisées] | [Opération prévue] | [Donnée ou livrable produit] |
+| [Étape] | [Données utilisées] | [Opération prévue] | [Donnée ou livrable produit] |
+| [Étape] | [Données utilisées] | [Opération prévue] | [Donnée ou livrable produit] |
 | [Étape] | [Données utilisées] | [Opération prévue] | [Donnée ou livrable produit] |
 
 ## 3. Tests et vérifications
