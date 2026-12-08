@@ -20,7 +20,7 @@ Déterminer s’il existe un lien et une tendance temporelle entre la taille des
 
 - **Territoire et période étudiés :** Parc national des Glaciers, à partir de 1965 
 - **Résultats attendus :** Carte du parc national, Graphiques illustrant, de manière journalière, l'occurrence des avalanches, l'indice de danger, le modèle SNOWPACK, la température, les précipitations, et ce, sur un continuum de temps de 1965 à aujourd'hui. Un graphique avec les mêmes informations, mais pour l'année 2025-2026.
-- **Limites connues :** Actuellement, certaines données n'ont pas encore été reçues.
+- **Limites connues :** Actuellement, les données de bulletin d'avalanche n'ont pas encore été reçues.
 
 ### Projet individuel
 
