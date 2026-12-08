@@ -17,14 +17,26 @@ Remplacez les indications entre crochets par les informations connues. Si un cho
 Vous pouvez aussi ajouter un schéma Mermaid pour illustrer le flux de traitement.
 
 | Étape | Données d’entrée | Traitement prévu | Résultat |
-| --- | --- | --- | --- |
+
+Lecture
 | Lire le fichier | [Données utilisées] | [Opération prévue] | [Donnée ou livrable produit] |
+| Convertir les virgules en points pour pouvoir convertir en float | [Données utilisées] | [Opération prévue] | [Donnée ou livrable produit] |
 | Choisir une colonne du CSV (indicateur à afficher sur le graphique Y) | [Données utilisées] | [Opération prévue] | [Donnée ou livrable produit] |
 | Choisir date-heure pour les X | [Données utilisées] | [Opération prévue] | [Donnée ou livrable produit] |
-| Convertir les virgules en points | [Données utilisées] | [Opération prévue] | [Donnée ou livrable produit] |
 | Filtrer les données par date à l'étude | [Données utilisées] | start_date = / end_date = | [Donnée ou livrable produit] |
 | Conserver les lignes du tableau qui sont dans l'intervalle de dates | [Données utilisées] | mask = (df['Date'] >= start_date) & (df['Date'] <= end_date) | [Donnée ou livrable produit] |
 | Filtrer le tableau avec le masque | [Données utilisées] | df_filtered = df.loc[mask] | [Donnée ou livrable produit] |
+
+Analyse
+| Calculer le nombre total de lignes filtrées pour l'indicateur choisi | [Données utilisées] | [Opération prévue] | [Donnée ou livrable produit] |
+| Calculer le nombre de ligne avec des valeurs manquantes | [Données utilisées] | [Opération prévue] | [Donnée ou livrable produit] |
+| [Étape] | [Données utilisées] | [Opération prévue] | [Donnée ou livrable produit] |
+
+Afficher les résultats 
+| Créer un graphique | [Données utilisées] | [Opération prévue] | [Donnée ou livrable produit] |
+| Afficher le graphique | [Données utilisées] | [Opération prévue] | [Donnée ou livrable produit] |
+
+Calculer des tendances
 | [Étape] | [Données utilisées] | [Opération prévue] | [Donnée ou livrable produit] |
 | [Étape] | [Données utilisées] | [Opération prévue] | [Donnée ou livrable produit] |
 | [Étape] | [Données utilisées] | [Opération prévue] | [Donnée ou livrable produit] |
