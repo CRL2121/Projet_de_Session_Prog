@@ -2,43 +2,42 @@
 
 ## 1. Titre du projet
 
-Déterminer l’évolution temporelle de la relation entre le couvert neigeux dans le bassin versant de la rivière Illecillewaet et le débit et le niveau de la rivière Illecillewaet, en Colombie-Britannique.
+Évolution temporelle de la relation entre l'occurence des avalanches et l’indice de danger dans le parc national des Glaciers depuis 1965.
 
 ## 2. Contexte et besoin
 
-Le bassin versant de la rivière Illecillewaet en Colombie-Britannique se déverse directement dans la plaine inondable de la ville de Revelstoke. Il est donc important de faire un suivi hydrologique de ces fluctuations afin de gérer l'utilisation des barrages et ainsi prévenir des inondations. Les quantités de neige reçu influencent directement le niveau de la rivière. De plus, les changements de régime des avalanches, c'est-à-dire leur augmentation en nombre, peut influencer l'hydrologie du bassin versant. Les communautés concernées sont celle de la population de Revelstoke, mais aussi les autres villes en aval qui borde la rivière Colombia, dans laquelle se déverse la rivière Illecillewaet et son bassin versant. Ces données répondent à un besoin de planification afin de prévenir les inondations et les nombreuses conséquences qui en découlent. Elles seraient donc très utiles pour la municipalité de Revelstoke ainsi que pour les districts régionaux de Colombia-Shuswap et de Kootenay central.
+Le parc national des Glaciers est un centre névralgique pour l'étude des avalanches. Ce territoire compte 134 couloirs d'avalanche qui s'ouvre jusqu'à la route transcanadienne, principale connexion entre l'intérieur du pays et la côte ouest. Le plus grand programme de contrôle d'avalanche au monde (?) y a été, de ce fait, mis sur pied afin d'assurer le transport de marchandise d'un côté et de l'autre de cette chaîne de montagne. De surcroît, il s'agit aussi d'un site de ski populaire et dont les bulletins d'avalanche  profitent aussi aux adeptes afin de leur donner les meilleures informations possibles sur les conditions et les risques. Ainsi, il est important de valider comment le régime avalancheux se transforme selon les changements climatiques observés et si un réajustement des connaissances et des pratiques est nécessaire afin de continuer à opérer de la manière la plus sécuritaire et efficiente possible.
 
 ## 3. Problématique
 
-De quelle manière les changements climatiques influencent la couverture neigeuse et l'hydrologie du Bassin versant de l'illecillewaet.
+De quelle manière les changements climatiques influencent l'occurrence des avalanches et est-ce que les barèmes de l'indice de danger sont toujours à jour ou faudrait-il l'ajuster ?
 
 ## 4. Objectifs
 
 *But : préciser ce que le projet doit accomplir. Indiquez un objectif général et quelques objectifs spécifiques.*
 
-- **Objectif général :** Évolution spatio-temporelle du couvert neigeux dans le bassin versant de la rivière Illecillewaet entre 1965 et 2026 et comparaison avec la température et le niveau de la rivière Illecillewaet
+- **Objectif général :** Déterminer l’évolution temporelle de la relation entre l'occurence des avalanches et l’indice de danger dans le parc national des Glaciers depuis 1965.
 - **Objectifs spécifiques :**
-  - Évaluer s'il y a une tendance entre le niveau de la rivière et l'épaisseur de la couverture de neige.
-  - Évaluer s'il y a une tendance entre la température et le niveau de la rivière.
-  - Quantifier la répartition en altitude de l'épaisseur de neige.
+  - Déterminer s’il existe un lien et une tendance temporelle entre la taille des avalanches et le type de problème (stabilité du couvert nival).
+  - Établir une classification entre le nombre d’avalanche et l’indice de danger émis aux 3 niveaux altitudinaux : Below treeline (BTL), Treeline (TL) et Alpine (ALP)
 
 ## 5. Périmètre
 
 *But : délimiter le territoire, la période et les éléments inclus ou exclus du projet.*
 
-- **Territoire :** Parc national des Glaciers, Bassin versant de la rivière illecilewaet
+- **Territoire :** Parc national des Glaciers
 - **Période :** À partir de 1965 
-- **Éléments inclus :** Température de l'air (1968), Précipitation (1968), Neige au sol (1980), Débit journalier (1963), Niveau journalier (2011)
+- **Éléments inclus :** Température de l'air (depuis 1968), Précipitation (depuis 1968), Bulletin d'avalanche (indice de danger, problème d'avalanche) (depuis ?), Modèle SNOWPACK
 - **Éléments exclus :** 
 
 ## 6. Résultats attendus
 
 *But : indiquer les livrables prévus et ce qu’ils permettront de comprendre.*
 
-Carte du bassin versant afin de comprendre la géographie du territoire
+Carte du parc national
 
-Graphiques : Température, niveau et débit
-             Taux de fonte, niveau et débit
+Graphiques : Graphiques illustrant, de manière journalière, l'occurrence des avalanches, l'indice de danger, le modèle SNOWPACK, la température, les précipitations, et ce, sur un continuum de temps de 1965 à aujourd'hui. 
+Un graphique avec les mêmes informations, mais pour l'année 2025-2026.
 
 [Décrivez les cartes, indicateurs, analyses ou autres résultats attendus.]
 
@@ -46,6 +45,6 @@ Graphiques : Température, niveau et débit
 
 *But : noter les contraintes à prendre en compte et les points qui restent à vérifier ou à décider.*
 
-- **Contraintes :** Plusieurs autres facteurs peuvent influencé le débit et le niveau de la rivière. Il ne sera pas possible de tous les prendre en compte pour ce travail. Il n'est pas certain que j'aurais accès aux données d'avalanches.
-- **Hypothèses à vérifier :** Les changements climatiques (température et nombre d'avalanche) augmentent la rapidité de la fonte des neiges et fait augmenter le débit et/ou le niveau de la rivière.
-- **Questions ouvertes :** (Chose à clarifier)
+- **Contraintes :** Actuellement, les données de bulletin d'avalanche n'ont pas encore été reçues.
+- **Hypothèses à vérifier :** L'occurrence des avalanches augmente en fonction de l'augmentation de l'indice de danger. 
+- **Questions ouvertes :** (Chose à clarifier) Quel problème de couche neigeuse cause le plus d'avalanche et les plus grosses avalanches ?
