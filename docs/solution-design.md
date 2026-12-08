@@ -22,7 +22,9 @@ Vous pouvez aussi ajouter un schéma Mermaid pour illustrer le flux de traitemen
 | Choisir une colonne du CSV (indicateur à afficher sur le graphique Y) | [Données utilisées] | [Opération prévue] | [Donnée ou livrable produit] |
 | Choisir date-heure pour les X | [Données utilisées] | [Opération prévue] | [Donnée ou livrable produit] |
 | Convertir les virgules en points | [Données utilisées] | [Opération prévue] | [Donnée ou livrable produit] |
-| Filtrer les données par date à l'étude | [Données utilisées] | [Opération prévue] | [Donnée ou livrable produit] |
+| Filtrer les données par date à l'étude | [Données utilisées] | start_date = / end_date = | [Donnée ou livrable produit] |
+| Conserver les lignes du tableau qui sont dans l'intervalle de dates | [Données utilisées] | mask = (df['Date'] >= start_date) & (df['Date'] <= end_date) | [Donnée ou livrable produit] |
+| Filtrer le tableau avec le masque | [Données utilisées] | df_filtered = df.loc[mask] | [Donnée ou livrable produit] |
 | [Étape] | [Données utilisées] | [Opération prévue] | [Donnée ou livrable produit] |
 | [Étape] | [Données utilisées] | [Opération prévue] | [Donnée ou livrable produit] |
 | [Étape] | [Données utilisées] | [Opération prévue] | [Donnée ou livrable produit] |
