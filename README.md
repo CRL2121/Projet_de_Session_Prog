@@ -1,27 +1,26 @@
-# Déterminer l’évolution temporelle de la relation entre le couvert neigeux dans le bassin versant de la rivière Illecillewaet et le débit et le niveau de la rivière Illecillewaet, en Colombie-Britannique.
+# Déterminer l’évolution temporelle de la relation entre l'occurence des avalanches et l’indice de danger dans le parc national des Glaciers depuis 1965.
 
 ## Présentation
 
-Ce projet porte sur le bassin versant de la rivière Illecillewaet. Il vise à déterminer l'impact des changements climatiques sur le réseau hydrologique, en s’appuyant sur les données météorologiques et hydriques, afin de mieux comprendre les changements encourues et prévenir les risques associés, notamment les inondations.
+Ce projet porte sur le régime avalancheux du parc national des Glaciers. Il vise à déterminer la relation entre la fréquence des avalanches et l'indice de danger émis de manière journalière, tout en prenant compte les changements climatiques par l'évolution de la température et des précipitations. L'analyse s’appuiera sur les données de stations météorologiques ainsi que sur les bulletins d'avalanche. Cette recherche permettra d'évaluer si les prévisions de l'indice de danger sont en accordance avec le nombre d'avalanche observé de manière journalière. 
 
 ### Problématique
 
-De quelle manière les changements climatiques influencent la couverture neigeuse et l'hydrologie du Bassin versant de l'illecillewaet.
+De quelle manière les changements climatiques influencent l'occurrence des avalanches et est-ce que les barèmes de l'indice de danger sont toujours à jour ou faudrait-il l'ajuster ?
 
 ### Objectifs
 
-Déterminer l’évolution temporelle de la relation entre le couvert neigeux dans le bassin versant de la rivière Illecillewaet et le débit et le niveau de la rivière Illecillewaet.
+Déterminer l’évolution temporelle de la relation entre l'occurence des avalanches et l’indice de danger dans le parc national des Glaciers depuis 1965.
 
-Déterminer l'influence de la température sur la fonte du couvert neigeux.
-Déterminer la relation temporelle entre le taux de fonte et l'impact sur le débit et/ou le niveau de la rivière.
-Évaluer si d'autres facteurs peuvent être la cause d'un changement de débit et de niveau de la rivière.
+Déterminer s’il existe un lien et une tendance temporelle entre la taille des avalanches et le type de problème (stabilité du couvert nival).
+Établir une classification entre le nombre d’avalanche et l’indice de danger émis aux 3 niveaux altitudinaux : Below treeline (BTL), Treeline (TL) et Alpine (ALP)
 
 
 ### Périmètre et limites
 
-- **Territoire et période étudiés :** Parc national des Glaciers, Bassin versant de la rivière illecilewaet, à partir de 1965 
-- **Résultats attendus :** Carte du bassin versant, Graphique illustrant la vitesse de la fonte et de l'impact sur le réseau hydrologique
-- **Limites connues :** Plusieurs autres facteurs peuvent influencé le débit et le niveau de la rivière. Il ne sera pas possible de tous les prendre en compte pour ce travail.
+- **Territoire et période étudiés :** Parc national des Glaciers, à partir de 1965 
+- **Résultats attendus :** Carte du parc national, Graphiques illustrant, de manière journalière, l'occurrence des avalanches, l'indice de danger, le modèle SNOWPACK, la température, les précipitations, et ce, sur un continuum de temps de 1965 à aujourd'hui. Un graphique avec les mêmes informations, mais pour l'année 2025-2026.
+- **Limites connues :** Actuellement, certaines données n'ont pas encore été reçues.
 
 ### Projet individuel
 
