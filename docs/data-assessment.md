@@ -10,7 +10,10 @@ Ajoutez une ligne par jeu de données. Inscrivez « à vérifier » si une infor
 
 | Jeu de données | Source ou lien | Format | Date des données | Licence ou conditions |
 | --- | --- | --- | --- | --- |
-| [Nom] | [Organisme ou URL] | [Format] | [Date ou période] | [Licence ou « à vérifier »] |
+| avalanche_observation_PNG.csv | [Organisme ou URL] | [Format] | [Date ou période] | [Licence ou « à vérifier »] |
+| donnee_climat_Roger_Pass.csv | [Organisme ou URL] | [Format] | [Date ou période] | [Licence ou « à vérifier »] |
+| donnees_climat_Fidelity.csv | [Organisme ou URL] | [Format] | [Date ou période] | [Licence ou « à vérifier »] |
+| Indice_Danger_Fictif_rempli.csv | [Organisme ou URL] | [Format] | [Date ou période] | [Licence ou « à vérifier »] |
 
 ## 2. Description et adéquation
 
