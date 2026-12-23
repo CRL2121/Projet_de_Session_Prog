@@ -10,10 +10,10 @@ Ajoutez une ligne par jeu de données. Inscrivez « à vérifier » si une infor
 
 | Jeu de données | Source ou lien | Format | Date des données | Licence ou conditions |
 | --- | --- | --- | --- | --- |
-| avalanche_observation_PNG.csv | [Organisme ou URL] | [Format] | [Date ou période] | [Licence ou « à vérifier »] |
-| donnee_climat_Roger_Pass.csv | [Organisme ou URL] | [Format] | [Date ou période] | [Licence ou « à vérifier »] |
-| donnees_climat_Fidelity.csv | [Organisme ou URL] | [Format] | [Date ou période] | [Licence ou « à vérifier »] |
-| Indice_Danger_Fictif_rempli.csv | [Organisme ou URL] | [Format] | [Date ou période] | [Licence ou « à vérifier »] |
+| avalanche_observation_PNG.csv | [Organisme ou URL] | CSV | 1964-11-23 à 2023-05-12 | Aucune |
+| donnee_climat_Roger_Pass.csv | [Organisme ou URL] | CSV | 1965-06-14 à 2026-09-30 | Aucune |
+| donnees_climat_Fidelity.csv | [Organisme ou URL] | CSV | 1969-01-01 à 2026-09-30 | Aucune |
+| Indice_Danger_Fictif_rempli.csv | Créé de manière fictive par l'utilisateur et rempli avec Copilote | CSV | 1965-06-14 à 2026-09-30 | Aucune |
 
 ## 2. Description et adéquation
 
