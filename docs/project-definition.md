@@ -31,10 +31,10 @@ De quelle manière les changements climatiques influencent l'occurrence des aval
 Graphiques : Graphiques illustrant, de manière journalière, l'occurrence des avalanches, l'indice de danger, la température, les précipitations, et ce, sur un continuum de temps de 1965 à aujourd'hui. 
 Un graphique avec les mêmes informations, mais pour l'année 2022-2023 uniquement.
 
-Ces graphiques permettront d'estimer des tendances climatiques et d'occurrence des événements avalancheux à travers les 60 dernières années. Ainsi, il sera possible de voir s'il est nécessaire d'adopter, dès maintenant, des mesures préventifs face à des possibles changements de régime.
+Ces graphiques permettront d'estimer des tendances climatiques et d'occurrence des événements avalancheux à travers les 60 dernières années. Ainsi, il sera possible de voir s'il est nécessaire d'adopter, dès maintenant, des mesures préventives face à de possibles changements de régime.
 
 ## 7. Contraintes et questions ouvertes
 
 - **Contraintes :** Actuellement, les données de bulletin d'avalanche n'ont pas encore été reçues.
 - **Hypothèses à vérifier :** L'occurrence des avalanches augmente en fonction de l'augmentation de l'indice de danger. 
-- **Questions ouvertes :** (Chose à clarifier) Quel problème de couche neigeuse cause le plus d'avalanche et les plus grosses avalanches ?
+- **Questions ouvertes :** Quel problème de couche neigeuse cause le plus d'avalanche et les plus grosses avalanches ?
