@@ -6,7 +6,7 @@
 
 ## 2. Contexte et besoin
 
-Le parc national des Glaciers est un centre névralgique pour l'étude des avalanches. Ce territoire compte 134 couloirs d'avalanche qui s'ouvre jusqu'à la route transcanadienne, principale connexion entre l'intérieur du pays et la côte ouest. Le plus grand programme de contrôle d'avalanche au monde (?) y a été, de ce fait, mis sur pied afin d'assurer le transport de marchandise d'un côté et de l'autre de cette chaîne de montagne. De surcroît, il s'agit aussi d'un site de ski populaire et dont les bulletins d'avalanche profitent aussi aux adeptes afin de leur donner les meilleures informations possibles sur les conditions et les risques. Ainsi, il est important de valider comment le régime avalancheux se transforme selon les changements climatiques observés et si un réajustement des connaissances et des pratiques est nécessaire afin de continuer à opérer de la manière la plus sécuritaire et efficiente possible.
+Le parc national des Glaciers est un centre névralgique pour l'étude des avalanches. Ce territoire compte 134 couloirs d'avalanche qui s'ouvre jusqu'à la route transcanadienne, principale connexion entre l'intérieur du pays et la côte ouest. Le plus grand programme de contrôle d'avalanche en Amérique du Nord y a été, de ce fait, mis sur pied afin d'assurer le transport de marchandise d'un côté et de l'autre de cette chaîne de montagne. De surcroît, il s'agit aussi d'un site de ski populaire et dont les bulletins d'avalanche profitent aussi aux adeptes afin de leur donner les meilleures informations possibles sur les conditions et les risques. Ainsi, il est important de valider comment le régime avalancheux se transforme selon les changements climatiques observés et si un réajustement des connaissances et des pratiques est nécessaire afin de continuer à opérer de la manière la plus sécuritaire et efficiente possible.
 
 ## 3. Problématique
 
@@ -27,7 +27,7 @@ De quelle manière les changements climatiques influencent l'occurrence des aval
 
 - **Territoire :** Parc national des Glaciers
 - **Période :** À partir de 1965 
-- **Éléments inclus :** Température de l'air (depuis 1968), Précipitation (depuis 1968), Bulletin d'avalanche (indice de danger, problème d'avalanche) (depuis ?), Modèle SNOWPACK
+- **Éléments inclus :** Température de l'air (depuis 1968), Précipitation (depuis 1968), Bulletin d'avalanche (indice de danger, problème d'avalanche) (depuis 1965), Observation d'avalanche (depuis 1964)
 - **Éléments exclus :** 
 
 ## 6. Résultats attendus
@@ -36,10 +36,8 @@ De quelle manière les changements climatiques influencent l'occurrence des aval
 
 Carte du parc national
 
-Graphiques : Graphiques illustrant, de manière journalière, l'occurrence des avalanches, l'indice de danger, le modèle SNOWPACK, la température, les précipitations, et ce, sur un continuum de temps de 1965 à aujourd'hui. 
+Graphiques : Graphiques illustrant, de manière journalière, l'occurrence des avalanches, l'indice de danger, la température, les précipitations, et ce, sur un continuum de temps de 1965 à aujourd'hui. 
 Un graphique avec les mêmes informations, mais pour l'année 2022-2023.
-
-[Décrivez les cartes, indicateurs, analyses ou autres résultats attendus.]
 
 ## 7. Contraintes et questions ouvertes
 
