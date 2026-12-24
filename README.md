@@ -19,7 +19,7 @@ Déterminer s’il existe un lien et une tendance temporelle entre la taille des
 ### Périmètre et limites
 
 - **Territoire et période étudiés :** Parc national des Glaciers, à partir de 1965 
-- **Résultats attendus :** Carte du parc national. Graphiques illustrant, de manière journalière, l'occurrence des avalanches, l'indice de danger, le modèle SNOWPACK, la température, les précipitations, et ce, sur un continuum de temps de 1965 à aujourd'hui. Un graphique avec les mêmes informations, mais pour l'année 2025-2026.
+- **Résultats attendus :** Graphiques illustrant, de manière journalière, l'occurrence des avalanches, l'indice de danger, la température, les précipitations, et ce, sur un continuum de temps de 1965 à aujourd'hui. Un graphique avec les mêmes informations, mais pour l'année 2025-2026.
 - **Limites connues :** Actuellement, les données de bulletin d'avalanche n'ont pas encore été reçues.
 
 ### Projet individuel
@@ -122,7 +122,7 @@ Ajoutez les décisions confirmées et les points structurants à suivre au journ
 
 ## Outils et exécution
 
-- **Langage ou environnement :** [à préciser]
+- **Langage ou environnement :** Python, VScode
 - **Bibliothèques et logiciels :** [à préciser, seulement ceux réellement utilisés]
 - **Installation :** [ajouter les étapes ou commandes nécessaires]
 - **Exécution :** [indiquer les commandes ou étapes pour reproduire le traitement]
