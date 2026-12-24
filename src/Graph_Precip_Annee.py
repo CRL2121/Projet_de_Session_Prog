@@ -29,8 +29,8 @@ df['Date'] = pd.to_datetime(df['Date/Heure'])
 # on peut filtrer les données par dates
 # date de début et date de fin
 # ou pour analyser 1 année complète
-start_date = '2022-10-15'
-end_date = '2023-05-12'
+start_date = '1965-11-15'
+end_date = '2026-09-30'
 
 # On conserve les lignes du tableau qui sont dans l'intervalle de dates
 mask = (df['Date'] >= start_date) & (df['Date'] <= end_date)
@@ -116,7 +116,7 @@ plt.legend()
 # mais en pointillés pour ne pas gêner la lecture des valeurs
 plt.grid(linestyle='--', alpha=0.5)
 
-plt.savefig('Graphique_Precip_Rogers_Pass_2022_2023.png')   
+plt.savefig('Graphique_Precip_Rogers_Pass.png')   
 
 
 ##Fidelity
@@ -143,8 +143,8 @@ df['Date'] = pd.to_datetime(df['Date/Heure'])
 # on peut filtrer les données par dates
 # date de début et date de fin
 # ou pour analyser 1 année complète
-start_date = '2022-10-15'
-end_date = '2023-05-12'
+start_date = '1965-11-15'
+end_date = '2026-09-30'
 
 # On conserve les lignes du tableau qui sont dans l'intervalle de dates
 mask = (df['Date'] >= start_date) & (df['Date'] <= end_date)
@@ -194,7 +194,7 @@ plt.subplots_adjust(bottom=0.2, left=0.07)
 plt.ylabel('Précipitation (mm)')
 plt.legend()
 plt.grid(linestyle='--', alpha=0.5)
-plt.savefig('Graphique_Precip_Fidelity_2022_2023.png')
+plt.savefig('Graphique_Precip_Fidelity.png')
 
 #-----------------------------------------------------------------------------------------
 # Affichons des résultats
