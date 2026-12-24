@@ -14,8 +14,6 @@ De quelle manière les changements climatiques influencent l'occurrence des aval
 
 ## 4. Objectifs
 
-*But : préciser ce que le projet doit accomplir. Indiquez un objectif général et quelques objectifs spécifiques.*
-
 - **Objectif général :** Déterminer l’évolution temporelle de la relation entre l'occurence des avalanches et l’indice de danger dans le parc national des Glaciers depuis 1965.
 - **Objectifs spécifiques :**
   - Déterminer s’il existe un lien et une tendance temporelle entre la taille des avalanches et le type de problème (stabilité du couvert nival).
@@ -23,25 +21,19 @@ De quelle manière les changements climatiques influencent l'occurrence des aval
 
 ## 5. Périmètre
 
-*But : délimiter le territoire, la période et les éléments inclus ou exclus du projet.*
-
 - **Territoire :** Parc national des Glaciers
 - **Période :** À partir de 1965 
 - **Éléments inclus :** Température de l'air (depuis 1968), Précipitation (depuis 1968), Bulletin d'avalanche (indice de danger, problème d'avalanche) (depuis 1965), Observation d'avalanche (depuis 1964)
-- **Éléments exclus :** 
+- **Éléments exclus :** Le modèle SNOWPACK a été exclu pour le moment car celui-ci est plus complexe et demandera de l'aide externe.
 
 ## 6. Résultats attendus
 
-*But : indiquer les livrables prévus et ce qu’ils permettront de comprendre.*
-
-Carte du parc national
-
 Graphiques : Graphiques illustrant, de manière journalière, l'occurrence des avalanches, l'indice de danger, la température, les précipitations, et ce, sur un continuum de temps de 1965 à aujourd'hui. 
-Un graphique avec les mêmes informations, mais pour l'année 2022-2023.
+Un graphique avec les mêmes informations, mais pour l'année 2022-2023 uniquement.
+
+Ces graphiques permettront d'estimer des tendances climatiques et d'occurrence des événements avalancheux à travers les 60 dernières années. Ainsi, il sera possible de voir s'il est nécessaire d'adopter, dès maintenant, des mesures préventifs face à des possibles changements de régime.
 
 ## 7. Contraintes et questions ouvertes
-
-*But : noter les contraintes à prendre en compte et les points qui restent à vérifier ou à décider.*
 
 - **Contraintes :** Actuellement, les données de bulletin d'avalanche n'ont pas encore été reçues.
 - **Hypothèses à vérifier :** L'occurrence des avalanches augmente en fonction de l'augmentation de l'indice de danger. 
