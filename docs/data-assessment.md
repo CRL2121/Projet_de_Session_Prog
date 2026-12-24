@@ -2,8 +2,6 @@
 
 ## 1. Sources des données
 
-*But : identifier les données utilisées et leur provenance.*
-
 | Jeu de données | Source ou lien | Format | Date des données | Licence ou conditions |
 | --- | --- | --- | --- | --- |
 | avalanche_observation_PNG.csv | https://www.frdr-dfdr.ca/repo/collection/glaciernationalpark | CSV | 1964-11-23 à 2023-05-12 | Aucune |
@@ -28,8 +26,6 @@
 
 ## 4. Qualité, limites et risques
 
-*But : noter les problèmes qui pourraient affecter l’analyse ou l’interprétation des résultats.*
-
-- **Qualité et complétude :** Peu de données manquantes
+- **Qualité et complétude :** Quelques données manquantes, parfois pendant plusieurs jours.
 - **Limites ou biais connus :** --
-- **Effet possible sur les résultats :** Parfois des trous dans les données, période sans données. Diminue la rigueur scientifique. Il devient plus difficile de faire des tendances.
+- **Effet possible sur les résultats :** Diminue la rigueur scientifique. Il devient plus difficile de calculer des tendances.
